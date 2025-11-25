@@ -1,0 +1,3 @@
+I am Deb Mukherjee
+I am learning AI
+I wish to learn Embeddings concept.
